@@ -1,1 +1,1 @@
-`kikuri` (hiroi) is the codename for a upcoming local manga tracking/release website, and the front-end of `Quang19992/momoka`
+`kikuri` (hiroi) is the codename for a upcoming local manga tracking/release website, and the front-end of [Quang19992/momoka](https://github.com/Quang19992/momoka)
