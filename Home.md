@@ -1,1 +1,1 @@
-Welcome to the front-end for `Sakuragaoka` (temp. name), code-named `kikuri` wiki.
+`kikuri` (hiroi) is the codename for a upcoming local manga tracking/release website, and the front-end of `Quang19992/momoka`
